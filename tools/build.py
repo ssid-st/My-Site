@@ -56,22 +56,23 @@ LANG_NAMES = {'en': 'EN', 'de': 'DE', 'ru': 'RU'}
 # Every text on the site, per language.
 T = {
     'en': {
-        'desc': 'Stanislav Sydorov, photographer. Love story, wedding, beauty, campaign, sport and boudoir photography.',
+        'desc': 'Stanislav Sydorov, photographer in Kassel. Love story, wedding, beauty, campaign, sport and boudoir photo sessions in Kassel.',
+        'in_city': 'in Kassel', 'city': 'Kassel',
         'photography': 'Photography', 'photographer': 'Photographer',
-        'h1_home': 'Stanislav Sydorov, photographer',
+        'h1_home': 'Stanislav Sydorov, photographer in Kassel',
         'menu': 'Menu', 'close': 'Close', 'skip': 'Skip to content', 'main_nav': 'Main',
         'theme': 'Switch light or dark theme', 'language': 'Language',
         'sections': {
             'projects': ('Projects', 'Personal and creative photo projects.'),
-            'lovestory': ('Love story', 'Love story photo sessions.'),
-            'weddings': ('Weddings', 'Wedding day photography.'),
-            'beauty': ('Beauty', 'Beauty and portrait photography.'),
+            'lovestory': ('Love story', 'Love story and couple photo sessions in Kassel.'),
+            'weddings': ('Weddings', 'Wedding photography in Kassel.'),
+            'beauty': ('Beauty', 'Beauty and portrait photography in Kassel.'),
             'campaign': ('Campaign', 'Commercial and fashion campaigns.'),
             'sport': ('Sport', 'Sport and fitness photography.'),
-            'boudoir': ('Boudoir', 'Boudoir photography.'),
+            'boudoir': ('Boudoir', 'Boudoir photography in Kassel.'),
         },
         'contact': 'Contact', 'contact_title': 'Contact & prices',
-        'contact_desc': 'Book a photo session with Stanislav Sydorov: Instagram, Telegram, Viber, e-mail.',
+        'contact_desc': 'Book a photo session in Kassel with Stanislav Sydorov: WhatsApp, Telegram, Instagram, Viber, e-mail.',
         'contact_intro': 'To book a photo session or ask about prices, write to me in any messenger or by e-mail. '
                          'I will reply as soon as possible.',
         'phone': 'Phone', 'email': 'E-mail',
@@ -94,26 +95,29 @@ T = {
         'f_err': 'The request could not be sent. Please write to me directly:',
         'or_write': 'Or write to me directly:',
         'albums': {'wedding-day': 'Wedding day'},
+        'all_albums': 'All albums', 'next_album': 'Next album', 'album_of': '{section} in Kassel',
+        'whatsapp': 'WhatsApp', 'write_wa': 'Write on WhatsApp',
     },
     'de': {
-        'desc': 'Stanislav Sydorov, Fotograf. Love Story, Hochzeit, Beauty, Kampagnen, Sport und Boudoir.',
+        'desc': 'Stanislav Sydorov, Fotograf in Kassel. Fotoshootings in Kassel: Love Story, Hochzeit, Beauty, Werbung, Sport und Boudoir.',
+        'in_city': 'in Kassel', 'city': 'Kassel',
         'photography': 'Fotografie', 'photographer': 'Fotograf',
-        'h1_home': 'Stanislav Sydorov, Fotograf',
+        'h1_home': 'Stanislav Sydorov, Fotograf in Kassel',
         'menu': 'Menü', 'close': 'Schließen', 'skip': 'Zum Inhalt springen', 'main_nav': 'Hauptmenü',
         'theme': 'Helles oder dunkles Design', 'language': 'Sprache',
         'sections': {
             'projects': ('Projekte', 'Persönliche und kreative Fotoprojekte.'),
-            'lovestory': ('Love Story', 'Love-Story-Fotoshootings für Paare.'),
-            'weddings': ('Hochzeiten', 'Hochzeitsfotografie.'),
-            'beauty': ('Beauty', 'Beauty- und Porträtfotografie.'),
+            'lovestory': ('Love Story', 'Paarshootings und Love Story in Kassel.'),
+            'weddings': ('Hochzeiten', 'Hochzeitsfotografie in Kassel.'),
+            'beauty': ('Beauty', 'Beauty- und Porträtfotografie in Kassel.'),
             'campaign': ('Kampagnen', 'Werbe- und Modekampagnen.'),
             'sport': ('Sport', 'Sport- und Fitnessfotografie.'),
-            'boudoir': ('Boudoir', 'Boudoir-Fotografie.'),
+            'boudoir': ('Boudoir', 'Boudoir-Fotografie in Kassel.'),
         },
         'contact': 'Kontakt', 'contact_title': 'Kontakt & Preise',
-        'contact_desc': 'Fotoshooting bei Stanislav Sydorov buchen: Instagram, Telegram, Viber, E-Mail.',
-        'contact_intro': 'Um ein Fotoshooting zu buchen oder nach Preisen zu fragen, schreiben Sie mir in einem '
-                         'beliebigen Messenger oder per E-Mail. Ich antworte so schnell wie möglich.',
+        'contact_desc': 'Fotoshooting in Kassel bei Stanislav Sydorov buchen: WhatsApp, Telegram, Instagram, Viber, E-Mail.',
+        'contact_intro': 'Sie möchten ein Fotoshooting buchen oder nach Preisen fragen? Schreiben Sie mir über '
+                         'einen Messenger Ihrer Wahl oder per E-Mail. Ich antworte so schnell wie möglich.',
         'phone': 'Telefon', 'email': 'E-Mail',
         'tap': 'Tippen Sie auf ein Album, um es zu öffnen.',
         'open_album': 'Album {name} öffnen, {count}',
@@ -121,37 +125,40 @@ T = {
         'prev': 'Zurück', 'next': 'Weiter', 'slide': 'Bild',
         'viewer': 'Fotoansicht', 'prev_photo': 'Vorheriges Foto', 'next_photo': 'Nächstes Foto', 'photo': 'Foto',
         'not_found_title': 'Seite nicht gefunden', 'not_found': 'Diese Seite existiert nicht.', 'home': 'Zur Startseite',
-        'rights': 'Alle Rechte vorbehalten.', 'versions': 'Versionen der Website',
+        'rights': 'Alle Rechte vorbehalten.', 'versions': 'Website-Versionen',
         'genres': 'Genres', 'selected_works': 'Ausgewählte Arbeiten', 'albums_n': 'Alben',
         'cta_title': 'Lassen Sie uns gemeinsam etwas Schönes schaffen',
-        'cta_text': 'Erzählen Sie mir von Ihrer Idee, und ich schlage Ort, Stimmung und Termin vor.',
+        'cta_text': 'Erzählen Sie mir von Ihrer Idee – ich schlage Ihnen Location, Stimmung und Termin vor.',
         'book': 'Shooting buchen', 'view': 'Ansehen', 'scroll': 'Scrollen',
-        'form_title': 'Shooting buchen', 'form_intro': 'Hinterlassen Sie eine Anfrage, ich melde mich innerhalb eines Tages.',
+        'form_title': 'Shooting buchen', 'form_intro': 'Schicken Sie mir eine Anfrage, ich melde mich innerhalb von 24 Stunden.',
         'f_name': 'Ihr Name', 'f_contact': 'Telefon, E-Mail oder Telegram', 'f_type': 'Art des Shootings',
-        'f_type_any': 'Noch unsicher', 'f_date': 'Wunschtermin', 'f_msg': 'Ihre Idee (optional)',
+        'f_type_any': 'Weiß ich noch nicht', 'f_date': 'Wunschtermin', 'f_msg': 'Ihre Idee (optional)',
         'f_send': 'Anfrage senden', 'f_sending': 'Wird gesendet…',
-        'f_ok': 'Vielen Dank! Ihre Anfrage wurde gesendet. Ich antworte bald.',
+        'f_ok': 'Vielen Dank! Ihre Anfrage ist angekommen. Ich melde mich bald bei Ihnen.',
         'f_err': 'Die Anfrage konnte nicht gesendet werden. Bitte schreiben Sie mir direkt:',
         'or_write': 'Oder schreiben Sie mir direkt:',
         'albums': {'wedding-day': 'Hochzeitstag'},
+        'all_albums': 'Alle Alben', 'next_album': 'Nächstes Album', 'album_of': '{section} in Kassel',
+        'whatsapp': 'WhatsApp', 'write_wa': 'Per WhatsApp schreiben',
     },
     'ru': {
-        'desc': 'Stanislav Sydorov, фотограф. Love story, свадьбы, бьюти, реклама, спорт и будуар.',
+        'desc': 'Stanislav Sydorov, фотограф в Касселе. Love story, свадьбы, бьюти, реклама, спорт и будуар в Касселе.',
+        'in_city': 'в Касселе', 'city': 'Кассель',
         'photography': 'фотограф', 'photographer': 'фотограф',
-        'h1_home': 'Stanislav Sydorov, фотограф',
+        'h1_home': 'Stanislav Sydorov, фотограф в Касселе',
         'menu': 'Меню', 'close': 'Закрыть', 'skip': 'Перейти к содержимому', 'main_nav': 'Главное меню',
         'theme': 'Светлая или тёмная тема', 'language': 'Язык',
         'sections': {
             'projects': ('Проекты', 'Личные и творческие фотопроекты.'),
-            'lovestory': ('Love story', 'Фотосессии love story для пар.'),
-            'weddings': ('Свадьбы', 'Свадебная фотосъёмка.'),
-            'beauty': ('Бьюти', 'Бьюти и портретная съёмка.'),
+            'lovestory': ('Love story', 'Фотосессии love story для пар в Касселе.'),
+            'weddings': ('Свадьбы', 'Свадебная фотосъёмка в Касселе.'),
+            'beauty': ('Бьюти', 'Бьюти и портретная съёмка в Касселе.'),
             'campaign': ('Реклама', 'Рекламные и fashion-съёмки.'),
             'sport': ('Спорт', 'Спортивная и фитнес-съёмка.'),
-            'boudoir': ('Будуар', 'Будуарная фотосъёмка.'),
+            'boudoir': ('Будуар', 'Будуарная фотосъёмка в Касселе.'),
         },
         'contact': 'Контакты', 'contact_title': 'Контакты и цены',
-        'contact_desc': 'Записаться на фотосессию к Stanislav Sydorov: Instagram, Telegram, Viber, e-mail.',
+        'contact_desc': 'Записаться на фотосессию в Касселе к Stanislav Sydorov: WhatsApp, Telegram, Instagram, Viber, e-mail.',
         'contact_intro': 'Чтобы записаться на фотосессию или узнать цены, напишите мне в любом мессенджере '
                          'или на e-mail. Я отвечу как можно скорее.',
         'phone': 'Телефон', 'email': 'E-mail',
@@ -174,6 +181,8 @@ T = {
         'f_err': 'Не получилось отправить заявку. Напишите мне напрямую:',
         'or_write': 'Или напишите мне напрямую:',
         'albums': {'wedding-day': 'День свадьбы'},
+        'all_albums': 'Все альбомы', 'next_album': 'Следующий альбом', 'album_of': '{section} в Касселе',
+        'whatsapp': 'WhatsApp', 'write_wa': 'Написать в WhatsApp',
     },
 }
 
@@ -234,10 +243,15 @@ CAROUSEL = [
 ]
 CAROUSEL_INTERVAL = 5500   # ms per slide
 
+WHATSAPP_URL = 'https://wa.me/491604542187'
+BASE_URL = 'https://ssid-st.github.io/My-Site/'   # no own domain yet (idea 40 skipped)
+SHARE_IMAGE = 'img/share.jpg'                       # 1200x630 preview for messengers and social networks
+
 CONTACTS = [
     # (key, label or text key, value, url, icon, opens new tab)
     ('instagram', 'Instagram', '@sidssphoto', 'https://www.instagram.com/sidssphoto/', 'instagram.png', True),
     ('facebook', 'Facebook', 'ssidorovphoto', 'https://www.facebook.com/ssidorovphoto/', 'facebook.png', True),
+    ('whatsapp', 'WhatsApp', '+49 160 454 21 87', WHATSAPP_URL, 'whatsapp.png', True),
     ('telegram', 'Telegram', '@sidssphoto', 'https://t.me/sidssphoto', 'telegram.png', True),
     ('phone', 'phone', '+49 160 454 21 87', 'tel:+491604542187', 'phone.png', False),
     ('viber', 'Viber', '+49 160 454 21 87', 'viber://chat?number=%2B491604542187', 'viber.png', False),
@@ -267,6 +281,17 @@ def save_webp(im, path, quality=WEBP_QUALITY):
     if icc:
         kwargs['icc_profile'] = icc
     im.convert('RGB').save(path, 'WEBP', **kwargs)
+
+
+AVIF_QUALITY = 55
+
+
+def save_avif(im, path, quality=AVIF_QUALITY):
+    icc = im.info.get('icc_profile')
+    kwargs = dict(quality=quality, speed=6)
+    if icc:
+        kwargs['icc_profile'] = icc
+    im.convert('RGB').save(path, 'AVIF', **kwargs)
 
 
 def load(path):
@@ -323,11 +348,12 @@ def photo_meta(rel_jpg):
     im = load(src)
     w, h = im.size
     for size in SIZES:
-        dst = os.path.join(out_dir, f'{stem}-{size}.webp')
-        if not fresh(dst, src):
-            copy = im.copy()
-            copy.thumbnail((size, size), Image.LANCZOS)
-            save_webp(copy, dst)
+        for ext, saver in (('webp', save_webp), ('avif', save_avif)):
+            dst = os.path.join(out_dir, f'{stem}-{size}.{ext}')
+            if not fresh(dst, src):
+                copy = im.copy()
+                copy.thumbnail((size, size), Image.LANCZOS)
+                saver(copy, dst)
     base = 'img/' + '/'.join(parts[1:-1]) + '/' + stem
     _meta_cache[rel_jpg] = (base, w, h, lqip(im))
     return _meta_cache[rel_jpg]
@@ -377,11 +403,13 @@ def make_cover_webp(section, album, photo):
     for scale in (1, 2):
         dst = os.path.join(out_dir, f'cover-{COVER_W * scale}.webp')
         paths.append(f'img/{section}/{album}/cover-{COVER_W * scale}.webp')
+        dst_avif = dst[:-5] + '.avif'
         same = os.path.exists(marker) and open(marker).read() == photo
-        if not (same and fresh(dst, src)):
+        if not (same and fresh(dst, src) and fresh(dst_avif, src)):
             im = im or trim_border(load(src))
             fit = ImageOps.fit(im, (COVER_W * scale, COVER_H * scale), Image.LANCZOS, centering=(0.5, 0.3))
             save_webp(fit, dst, quality=74)
+            save_avif(fit, dst_avif, quality=50)
     with open(marker, 'w') as f:
         f.write(photo)
     with Image.open(os.path.join(ROOT, paths[0])) as small:
@@ -462,6 +490,45 @@ def num(i):
     return f'{i:02d}'
 
 
+def picture(src_webp, srcset_webp, sizes, attrs):
+    """<picture> with an AVIF source (about a third lighter) and the WebP <img> as fallback."""
+    avif = srcset_webp.replace('.webp', '.avif')
+    return (f'<picture><source type="image/avif" srcset="{avif}" sizes="{sizes}">'
+            f'<img src="{src_webp}" srcset="{srcset_webp}" sizes="{sizes}" {attrs}></picture>')
+
+
+def album_file(section, album):
+    return f'{section}-{album}.html'
+
+
+SITEMAP = []   # (lang, filename) of every indexable page
+
+
+def page_url(lang, filename):
+    folder = dict(LANGS)[lang]
+    return BASE_URL + (folder + '/' if folder else '') + ('' if filename == 'index.html' else filename)
+
+
+def json_ld(lang):
+    t = T[lang]
+    data = {
+        '@context': 'https://schema.org',
+        '@type': 'ProfessionalService',
+        'name': f'{SITE_NAME} {T["en"]["photography"]}',
+        'description': t['desc'],
+        'url': page_url(lang, 'index.html'),
+        'image': BASE_URL + SHARE_IMAGE,
+        'telephone': '+491604542187',
+        'email': FORM_EMAIL,
+        'address': {'@type': 'PostalAddress', 'addressLocality': 'Kassel', 'addressRegion': 'Hessen',
+                    'addressCountry': 'DE'},
+        'areaServed': {'@type': 'City', 'name': 'Kassel'},
+        'founder': {'@type': 'Person', 'name': SITE_NAME, 'jobTitle': T['en']['photographer']},
+        'sameAs': [url for key, _, _, url, _, _ in CONTACTS if url.startswith('https://')],
+    }
+    return '  <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>\n'
+
+
 def booking_dialog(lang):
     t = T[lang]
     options = ''.join(f'<option>{e(t["sections"][s][0])}</option>' for s in SECTION_KEYS if s != 'projects')
@@ -484,7 +551,7 @@ def booking_dialog(lang):
       <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit" class="btn btn-accent booking-send">{e(t['f_send'])}</button>
       <p class="booking-status" role="status" aria-live="polite"></p>
-      <p class="booking-direct">{e(t['or_write'])} <a href="mailto:{FORM_EMAIL}">{FORM_EMAIL}</a> · <a href="https://t.me/sidssphoto" target="_blank" rel="noopener noreferrer">Telegram</a></p>
+      <p class="booking-direct">{e(t['or_write'])} <a href="{WHATSAPP_URL}" target="_blank" rel="noopener noreferrer">WhatsApp</a> · <a href="https://t.me/sidssphoto" target="_blank" rel="noopener noreferrer">Telegram</a> · <a href="mailto:{FORM_EMAIL}">{FORM_EMAIL}</a></p>
     </form>
   </dialog>
 '''
@@ -508,7 +575,20 @@ def page(lang, filename, title, description, body, active=None, scripts=(), body
         f'<img src="{pre}icons/{icon}" alt="" width="24" height="24"></a></li>'
         for key, label, value, url, icon, new_tab in CONTACTS)
     body_attr = f' class="{body_class}"' if body_class else ''
-    full_title = f'{title} — {SITE_NAME} {t["photography"]}' if title else f'{SITE_NAME} — {t["photographer"]}'
+    full_title = (f'{title} — {SITE_NAME}, {t["photographer"]} {t["in_city"]}' if title
+                  else f'{SITE_NAME} — {t["photographer"]} {t["in_city"]}')
+    indexable = filename != '404.html'
+    if indexable:
+        SITEMAP.append((lang, filename))
+        seo = f'  <link rel="canonical" href="{page_url(lang, filename)}">\n' + ''.join(
+            f'  <link rel="alternate" hreflang="{code}" href="{page_url(code, filename)}">\n' for code, _ in LANGS)
+        seo += f'  <link rel="alternate" hreflang="x-default" href="{page_url("en", filename)}">\n'
+        seo += f'  <meta property="og:url" content="{page_url(lang, filename)}">\n'
+    else:
+        seo = '  <meta name="robots" content="noindex">\n'
+    if filename == 'index.html':
+        seo += json_ld(lang)
+    locale = {'en': 'en_US', 'de': 'de_DE', 'ru': 'ru_RU'}[lang]
     script_tags = ''.join(f'  <script src="{pre}js/{s}" defer></script>\n' for s in ('site.js',) + tuple(scripts))
     return f'''<!DOCTYPE html>
 <html lang="{lang}" data-theme="dark">
@@ -522,7 +602,13 @@ def page(lang, filename, title, description, body, active=None, scripts=(), body
   <meta property="og:type" content="website">
   <meta property="og:title" content="{e(full_title)}">
   <meta property="og:description" content="{e(description)}">
-  <meta name="color-scheme" content="dark light">
+  <meta property="og:image" content="{BASE_URL}{SHARE_IMAGE}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="{locale}">
+  <meta property="og:site_name" content="{SITE_NAME}">
+  <meta name="twitter:card" content="summary_large_image">
+{seo}  <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#141415">
   <link rel="apple-touch-icon" sizes="180x180" href="{pre}ico/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="{pre}ico/favicon-32x32.png">
@@ -531,9 +617,8 @@ def page(lang, filename, title, description, body, active=None, scripts=(), body
   <link rel="mask-icon" href="{pre}ico/safari-pinned-tab.svg" color="#000000">
   <meta name="msapplication-TileColor" content="#000000">
   <meta name="msapplication-config" content="{pre}ico/browserconfig.xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Manrope:wght@400;500;700&amp;display=swap">
+  <link rel="preload" href="{pre}fonts/manrope-{'cyrillic' if lang == 'ru' else 'latin'}-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{pre}css/fonts.css">
   <link rel="stylesheet" href="{pre}css/style.css">
 </head>
 <body{body_attr} data-view="{e(t['view'])}">
@@ -548,7 +633,7 @@ def page(lang, filename, title, description, body, active=None, scripts=(), body
       <div class="nav-visual" aria-hidden="true"><img alt="" src="{pre}{NAV_IMAGES.get(active or '', NAV_IMAGES['projects.html'])}" loading="lazy"></div>
       <div class="nav-contact">
         <a href="tel:+491604542187">+49 160 454 21 87</a>
-        <span class="nav-social"><a href="https://t.me/sidssphoto" target="_blank" rel="noopener noreferrer">Telegram</a> · <a href="https://www.instagram.com/sidssphoto/" target="_blank" rel="noopener noreferrer">Instagram</a></span>
+        <span class="nav-social"><a href="{WHATSAPP_URL}" target="_blank" rel="noopener noreferrer">WhatsApp</a> · <a href="https://t.me/sidssphoto" target="_blank" rel="noopener noreferrer">Telegram</a> · <a href="https://www.instagram.com/sidssphoto/" target="_blank" rel="noopener noreferrer">Instagram</a></span>
         <button type="button" class="btn btn-accent" data-book aria-haspopup="dialog">{e(t['book'])}{ARROW}</button>
       </div>
       <div class="nav-tools">
@@ -574,7 +659,10 @@ def page(lang, filename, title, description, body, active=None, scripts=(), body
     <p class="copyright">&copy; 2018&ndash;{date.today().year} {SITE_NAME}. {e(t['rights'])} &middot; <a href="{pre}versions/index.html">{e(t['versions'])}</a></p>
   </footer>
 
-  <button type="button" class="book-float" data-book aria-haspopup="dialog">{e(t['book'])}</button>
+  <div class="book-float">
+    <a class="wa-float" href="{WHATSAPP_URL}" target="_blank" rel="noopener noreferrer" aria-label="{e(t['write_wa'])}" title="{e(t['write_wa'])}"><img src="{pre}icons/whatsapp.png" alt="" width="22" height="22"></a>
+    <button type="button" class="book-float-btn" data-book aria-haspopup="dialog">{e(t['book'])}</button>
+  </div>
 {booking_dialog(lang)}
   <div class="grain" aria-hidden="true"></div>
 {script_tags}</body>
@@ -632,16 +720,15 @@ def build_section(lang, section, albums):
     for n, (album, metas, (c1, c2, c_lqip)) in enumerate(albums):
         name = album_title(album, lang)
         count = count_label(lang, len(metas))
-        data = json.dumps([[pre + b, w, h, q] for b, w, h, q in metas], separators=(',', ':'))
         size = '(max-width: 700px) 100vw, 50vw' if n in big else '(max-width: 700px) 50vw, 25vw'
+        img = picture(f'{pre}{c1}', f'{pre}{c1} {COVER_W}w, {pre}{c2} {COVER_W * 2}w', size,
+                      f'alt="" width="{COVER_W}" height="{COVER_H}" loading="{"eager" if n < 3 else "lazy"}" decoding="async"')
         cards.append(
             f'      <figure class="album-item reveal{" is-big" if n in big else ""}">\n'
-            f'        <button type="button" class="album" data-title="{e(name)}" data-photos="{e(data)}" '
+            f'        <a class="album" href="{album_file(section, album)}" '
             f'aria-label="{e(t["open_album"].format(name=name, count=count))}" style="--lqip:url({c_lqip})">\n'
-            f'          <img src="{pre}{c1}" srcset="{pre}{c1} {COVER_W}w, {pre}{c2} {COVER_W * 2}w" '
-            f'sizes="{size}" alt="" width="{COVER_W}" height="{COVER_H}" '
-            f'loading="{"eager" if n < 3 else "lazy"}" decoding="async">\n'
-            f'        </button>\n'
+            f'          {img}\n'
+            f'        </a>\n'
             f'        <figcaption><span class="item-num">{num(n + 1)}</span>'
             f'<span class="item-name">{e(name)}</span><span class="item-count">{e(count)}</span></figcaption>\n'
             f'      </figure>')
@@ -651,10 +738,75 @@ def build_section(lang, section, albums):
             f'      <h1 class="page-title">{e(title)}</h1>\n'
             f'      <p class="intro">{e(intro)} {e(t["tap"])}</p>\n'
             f'    </header>\n'
-            f'    <div class="album-grid count-{min(len(albums), 4)}" data-labels="{e(json.dumps({k: t[k] for k in ("viewer", "close", "prev_photo", "next_photo", "photo")}))}">\n'
+            f'    <div class="album-grid count-{min(len(albums), 4)}">\n'
             + '\n'.join(cards) + '\n    </div>\n' + cta_block(lang))
     write(out_path(lang, f'{section}.html'),
           page(lang, f'{section}.html', title, f'{intro} {t["desc"]}', body,
+               active=f'{section}.html'))
+    for n, album in enumerate(albums):
+        build_album(lang, section, album, albums[(n + 1) % len(albums)] if len(albums) > 1 else None)
+
+
+def story_rows(metas):
+    """Group photos into rows: landscapes alone and full width, portraits in pairs."""
+    rows, i = [], 0
+    while i < len(metas):
+        w, h = metas[i][1], metas[i][2]
+        if w <= h and i + 1 < len(metas) and metas[i + 1][1] <= metas[i + 1][2]:
+            rows.append([i, i + 1])
+            i += 2
+        else:
+            rows.append([i])
+            i += 1
+    return rows
+
+
+def build_album(lang, section, album_entry, next_entry):
+    t = T[lang]
+    pre = '' if lang == 'en' else '../'
+    album, metas, (c1, c2, c_lqip) = album_entry
+    name = album_title(album, lang)
+    sec_title = t['sections'][section][0]
+    data = json.dumps([[pre + b, w, h, q] for b, w, h, q in metas], separators=(',', ':'))
+    labels = e(json.dumps({k: t[k] for k in ('viewer', 'close', 'prev_photo', 'next_photo', 'photo')}))
+    rows = []
+    for r, idxs in enumerate(story_rows(metas)):
+        kind = 'pair' if len(idxs) == 2 else ('wide' if metas[idxs[0]][1] > metas[idxs[0]][2] else 'single')
+        figs = []
+        for i in idxs:
+            b, w, h, q = metas[i]
+            alt = f'{sec_title}: {name}, {t["photo"]} {i + 1} / {len(metas)}'
+            sizes = '(max-width: 700px) 100vw, 50vw' if kind == 'pair' else '(max-width: 700px) 100vw, 80vw'
+            lazy = 'fetchpriority="high"' if i == 0 else 'loading="lazy"'
+            img = picture(f'{pre}{b}-1600.webp', f'{pre}{b}-800.webp 800w, {pre}{b}-1600.webp 1600w', sizes,
+                          f'alt="{e(alt)}" width="{w}" height="{h}" {lazy} decoding="async"')
+            figs.append(f'        <button type="button" class="album story-photo" data-start="{i}" '
+                        f'aria-label="{e(alt)}" style="--lqip:url({q});aspect-ratio:{w}/{h}">{img}</button>')
+        rows.append(f'      <div class="story-row is-{kind} reveal">\n' + '\n'.join(figs) + '\n      </div>')
+    nxt = ''
+    if next_entry:
+        n_album, n_metas, (n1, n2, n_lqip) = next_entry
+        n_name = album_title(n_album, lang)
+        nxt = (f'    <a class="story-next reveal" href="{album_file(section, n_album)}">\n'
+               f'      <span class="eyebrow">{e(t["next_album"])}</span>\n'
+               f'      <span class="story-next-name">{e(n_name)}{ARROW}</span>\n'
+               f'      <img src="{pre}{n1}" alt="" width="{COVER_W}" height="{COVER_H}" loading="lazy" decoding="async">\n'
+               f'    </a>\n')
+    index = SECTION_KEYS.index(section) + 1
+    intro = t['sections'][section][1]
+    body = (f'    <header class="page-head story-head">\n'
+            f'      <p class="eyebrow"><a class="back-link" href="{section}.html">{CHEVRON_L}{e(sec_title)}</a>'
+            f' · <span class="accent">{num(index)}</span> · {e(count_label(lang, len(metas)))}</p>\n'
+            f'      <h1 class="page-title">{e(name)}</h1>\n'
+            f'      <p class="intro">{e(intro)}</p>\n'
+            f'    </header>\n'
+            f'    <div class="story" data-title="{e(name)}" data-photos="{e(data)}" data-labels="{labels}">\n'
+            + '\n'.join(rows) + '\n    </div>\n' + nxt +
+            f'    <p class="story-all"><a href="{section}.html">{CHEVRON_L}{e(t["all_albums"])} · {e(sec_title)}</a></p>\n'
+            + cta_block(lang))
+    desc = f'{name} — {t["album_of"].format(section=sec_title)}. {intro} {SITE_NAME}, {t["photographer"]} {t["in_city"]}.'
+    write(out_path(lang, album_file(section, album)),
+          page(lang, album_file(section, album), f'{name} · {sec_title}', desc, body,
                active=f'{section}.html', scripts=('gallery.js',)))
 
 
@@ -695,7 +847,7 @@ def build_home(lang, albums):
             f'        <div class="hero-caption">\n'
             f'          <span class="hero-count"><span class="accent">{num(i + 1)}</span> / {num(total)} · {e(label)}</span>\n'
             f'          <span class="hero-album"><span>{e(album)}</span></span>\n'
-            f'          <a class="hero-link" href="{section}.html">{e(t["view_gallery"])}{ARROW}</a>\n'
+            f'          <a class="hero-link" href="{album_file(section, src.split("/")[2])}">{e(t["view_gallery"])}{ARROW}</a>\n'
             f'        </div>\n'
             f'      </div>')
 
@@ -725,10 +877,12 @@ def build_home(lang, albums):
         base, w, h, q = photo_meta(src)
         album = album_title(src.split('/')[2], lang)
         works.append(
-            f'        <a class="work reveal" href="{section}.html" style="--lqip:url({q})">\n'
-            f'          <span class="work-frame" style="aspect-ratio:{w}/{h}"><img src="{pre}{base}-800.webp" '
-            f'srcset="{pre}{base}-800.webp 800w, {pre}{base}-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 45vw" '
-            f'alt="{e(t["sections"][section][0])}: {e(album)}" width="{w}" height="{h}" loading="lazy" decoding="async"></span>\n'
+            f'        <a class="work reveal" href="{album_file(section, src.split("/")[2])}" style="--lqip:url({q})">\n'
+            f'          <span class="work-frame" style="aspect-ratio:{w}/{h}">'
+            + picture(f'{pre}{base}-800.webp', f'{pre}{base}-800.webp 800w, {pre}{base}-1600.webp 1600w',
+                      '(max-width: 700px) 100vw, 45vw',
+                      f'alt="{e(t["sections"][section][0])}: {e(album)}" width="{w}" height="{h}" loading="lazy" decoding="async"')
+            + '</span>\n'
             f'          <span class="work-cap"><span class="accent">{num(k + 1)}</span> {e(album)} <em>{e(t["sections"][section][0])}</em></span>\n'
             f'        </a>')
 
@@ -841,6 +995,32 @@ def main():
         build_home(lang, albums)
         build_contact(lang)
         build_404(lang)
+    make_share_image()
+    write_sitemap()
+
+
+def make_share_image():
+    """1200x630 picture shown when a link to the site is shared in a messenger."""
+    dst = os.path.join(ROOT, SHARE_IMAGE)
+    src = os.path.join(ROOT, CAROUSEL[0][0])
+    if fresh(dst, src):
+        return
+    im = ImageOps.fit(load(src), (1200, 630), Image.LANCZOS, centering=(0.5, 0.35))
+    save_jpeg(im, dst, quality=84)
+
+
+def write_sitemap():
+    today = date.today().isoformat()
+    urls = []
+    for lang, filename in SITEMAP:
+        alts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{code}" href="{page_url(code, filename)}"/>'
+                       for code, _ in LANGS)
+        prio = '1.0' if filename == 'index.html' else '0.6' if '-' in filename else '0.8'
+        urls.append(f'  <url>\n    <loc>{page_url(lang, filename)}</loc>{alts}\n'
+                    f'    <lastmod>{today}</lastmod>\n    <priority>{prio}</priority>\n  </url>')
+    write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+          + '\n'.join(urls) + '\n</urlset>\n')
 
 
 if __name__ == '__main__':

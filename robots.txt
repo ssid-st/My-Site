@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ssid-st.github.io/My-Site/sitemap.xml

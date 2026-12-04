@@ -1,10 +1,12 @@
 /*
  * Album viewer (lightbox), no dependencies.
  *
- * Each album tile (.album) carries:
+ * An album page has a .story block that carries:
  *   data-title  — album name
  *   data-photos — JSON [[base, width, height, tinyPreview], ...]
  *                 the photo is base + '-800.webp' or base + '-1600.webp'
+ *   data-labels — texts for the viewer buttons
+ * and one button (.story-photo, data-start = photo number) per photo.
  *
  *  - the first photo grows out of the tile that was pressed, and shrinks back into it on close
  *  - photos change with a short slide and blur, or follow the finger when swiped
@@ -14,8 +16,8 @@
 (function () {
   'use strict';
 
-  var grid = document.querySelector('.album-grid');
-  var albums = document.querySelectorAll('.album[data-photos]');
+  var grid = document.querySelector('.story');
+  var albums = document.querySelectorAll('.story-photo');
   if (!grid || !albums.length) return;
 
   var L = {};
@@ -150,17 +152,17 @@
   /* ---- Open / close ---- */
   function open(tile) {
     if (busy) return;
-    try { photos = JSON.parse(tile.getAttribute('data-photos')); } catch (e) { return; }
+    try { photos = JSON.parse(grid.getAttribute('data-photos')); } catch (e) { return; }
     if (!photos.length) return;
-    title = tile.getAttribute('data-title') || '';
+    title = grid.getAttribute('data-title') || '';
     opener = tile;
-    index = 0;
+    index = parseInt(tile.getAttribute('data-start'), 10) || 0;
     busy = true;
 
     box.classList.add('is-open');
     document.body.classList.add('lb-lock');
     stage.innerHTML = '';
-    frame = makeFrame(0);
+    frame = makeFrame(index);
     stage.appendChild(frame);
     updateCaption();
 
@@ -175,15 +177,20 @@
       box.classList.add('ui-on');
     });
     closeBtn.focus({ preventScroll: true });
-    preload(1);
-    preload(-1);
+    preload(index + 1);
+    preload(index - 1);
   }
 
   function close() {
     if (busy || !box.classList.contains('is-open')) return;
     busy = true;
     box.classList.remove('ui-on');
-    var tile = opener;
+    // shrink back into the photo that is open now, scrolled into view under the viewer
+    var tile = albums[index] || opener;
+    if (tile !== opener) {
+      opener.style.visibility = '';
+      tile.scrollIntoView({ block: 'center' });
+    }
     var done = function () {
       box.classList.remove('is-open');
       document.body.classList.remove('lb-lock');
@@ -315,7 +322,7 @@
     // start loading the first photo as soon as the finger or mouse is on the tile
     var warm = function () {
       try {
-        var p = JSON.parse(tile.getAttribute('data-photos'))[0];
+        var p = JSON.parse(grid.getAttribute('data-photos'))[+tile.getAttribute('data-start') || 0];
         new Image().src = srcFor(p, fitRect(p[1], p[2]));
       } catch (e) { /* ignore */ }
     };
